@@ -1,7 +1,7 @@
 # 2024-DATA3406-CC04-Group4-Assignment2
 
 ## Driving Question
-**Do they have at least 15 minutes of moderate activity at the typical times that people travel to and from work?**
+Do they have at least 15 minutes of moderate activity at the typical times that people travel to and from work?
 
 ## Importance of the Driving Question
 This question is important because understanding activity levels during commuting times can provide insights into the integration of physical activity into daily routines, which is crucial for promoting healthier lifestyles.

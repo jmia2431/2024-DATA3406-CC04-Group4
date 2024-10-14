@@ -7,12 +7,12 @@ Do they have at least 15 minutes of moderate activity at the typical times that 
 This question is important because understanding activity levels during commuting times can provide insights into the integration of physical activity into daily routines, which is crucial for promoting healthier lifestyles.
 
 ## Team Members and Roles
-- **[Name 1]** - Manager [Click to Name 1's Personal Planning and Progress Wiki Page]([#])
-- **[Name 2]** - Tracker [Click to Name 2's Personal Planning and Progress Wiki Page]([#])
-- **[Name 3]** - Ed Tracker [Click to Name 3's Personal Planning and Progress Wiki Page]([#])
-- **[Name 4]** - Grading Requirements Coordinator [Click to Name 4's Personal Planning and Progress Wiki Page]([#])
-- **[Name 5]** - Product Notebook Coordinator [Click to Name 5's Personal Planning and Progress Wiki Page]([#])
-- **[Name 6]** - GitHub Expert [Click to Name 6's Personal Planning and Progress Wiki Page]([#])
+- **[Name 1]** - Manager [Click to Name 1's Wiki Page]([#])
+- **[Name 2]** - Tracker [Click to Name 2's Wiki Page]([#])
+- **[Name 3]** - Ed Tracker [Click to Name 3's Wiki Page]([#])
+- **[Name 4]** - Grading Requirements Coordinator [Click to Name 4's Wiki Page]([#])
+- **[Name 5]** - Product Notebook Coordinator [Click to Name 5's Wiki Page]([#])
+- **[Name 6]** - GitHub Expert [Click to Name 6's Wiki Page]([#])
 
 ## Ethical Analysis
 [Click to the Ethical Analysis Wiki Page](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/wiki/5.-Ethical-analysis)

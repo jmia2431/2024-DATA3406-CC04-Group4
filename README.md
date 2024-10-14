@@ -15,12 +15,12 @@ This question is important because understanding activity levels during commutin
 - **[Name 6]** - GitHub Expert [Click to Name 6's Wiki Page]([#])
 
 ## Ethical Analysis
-[Click to the Ethical Analysis Wiki Page](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/wiki/5.-Ethical-analysis)
+[Click to the Ethical Analysis](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/wiki/5.-Ethical-analysis)
 
 ## Group Processes
-[Click to the Group Processes Wiki Page]()
+[Click to the Group Processes]()
 
-[Click to  to Wiki Page with Minutes for Each Group Meeting](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/wiki/6.-Meeting-minutes)
+[Click to  to the Meeting Minutes](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/wiki/6.-Meeting-minutes)
 
 
 ## Group Reflection on Processes and Product Notebook

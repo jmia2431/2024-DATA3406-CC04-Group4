@@ -31,4 +31,4 @@ This question is important because understanding activity levels during commutin
 [Click to the Product Notebook](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/blob/main/Product%20Notebook%20.ipynb)
 
 ## Product Notebook Results and Answer to the Driving Question
-[Link to the Product Notebook]([#](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/blob/main/Product%20Notebook%20.ipynb))
+[Click to the Product Notebook](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/blob/main/Product%20Notebook%20.ipynb)

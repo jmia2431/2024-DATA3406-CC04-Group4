@@ -7,7 +7,7 @@ Do they have at least 15 minutes of moderate activity at the typical times that 
 This question is important because understanding activity levels during commuting times can provide insights into the integration of physical activity into daily routines, which is crucial for promoting healthier lifestyles.
 
 ## Team Members and Roles
-- **Pengfei Zhong(Clark)** - Manager & README Coordinator[Click to Pengfei's Wiki Page](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/wiki/Pengfei's-Page)
+- **Pengfei Zhong(Clark)** - Manager & README Coordinator [Click to Pengfei's Wiki Page](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/wiki/Pengfei's-Page)
 - **Jinghang Miao(Mia)** - Tracker [Click to Mia's Wiki Page](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/wiki/Mia's-Page)
 - **Shiying Yu** - Ed Tracker & Grading requirements Coordinator [Click to Shiying's Wiki Page](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/wiki/Shiying's-page)
 - **Alex Garman Christensen** - Doomsayer & Information Researcher [Click to Alex's Wiki Page](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/wiki/Alex's-Page)

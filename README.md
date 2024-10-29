@@ -15,16 +15,15 @@ This question is important because understanding activity levels during commutin
 - **Zahra Fathullah** - Recorder [Click to Zahra's Wiki Page](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/wiki/Zahra's-page)
 
 ## Ethical Analysis
-[Click to the Ethical Analysis](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/wiki/5.-Ethical-analysis)
+[Click to the Ethical Analysis](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/wiki/3.-Ethical-analysis)
 
 ## Group Processes
 [Click to the Individual Contributions](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/wiki/4.-Individual-Contribution)
 
-[Click to the Meeting Minutes](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/wiki/6.-Meeting-minutes)
-
+[Click to the Meeting Minutes](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/wiki/5.-Meeting-minutes)
 
 ## Group Reflection on Processes and Product Notebook
-[Click to the Reflection Report](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/wiki/4.-Group-reflection-on-group-processes-and-product-notebook)
+[Click to the Reflection Report](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/wiki/6.-Group-reflection-on-group-processes-and-product-notebook)
 
 ## Product Notebook Code
 [Click to the Product Notebook](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/blob/main/Product_Notebook%20.ipynb)

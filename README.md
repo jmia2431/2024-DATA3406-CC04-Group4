@@ -27,7 +27,7 @@ This question is important because understanding activity levels during commutin
 [Click to the Reflection Report](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/wiki/4.-Group-reflection-on-group-processes-and-product-notebook)
 
 ## Product Notebook Code
-[Click to the Product Notebook](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/blob/main/Product%20Notebook%20.ipynb)
+[Click to the Product Notebook](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/blob/main/Product_Notebook%20.ipynb)
 
 ## Product Notebook Results and Answer to the Driving Question
-[Click to the Product Notebook](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/blob/main/Product%20Notebook%20.ipynb)
+[Click to the Product Notebook](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/blob/main/Product_Notebook%20.ipynb)

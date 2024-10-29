@@ -18,7 +18,7 @@ This question is important because understanding activity levels during commutin
 [Click to the Ethical Analysis](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/wiki/5.-Ethical-analysis)
 
 ## Group Processes
-[Click to the Individual Contributions](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/wiki/7.-Individual-Contribution)
+[Click to the Individual Contributions]([https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/wiki/7.-Individual-Contribution](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/wiki/4.-Individual-Contribution))
 
 [Click to the Meeting Minutes](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/wiki/6.-Meeting-minutes)
 

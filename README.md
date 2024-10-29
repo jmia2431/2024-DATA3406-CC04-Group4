@@ -32,7 +32,7 @@ This question is important because understanding activity levels during commutin
 ## Product Notebook Results and Answer to the Driving Question
 [Click to the Product Notebook](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/blob/main/Product_Notebook%20.ipynb)
 
-### Pipeline of Data Analysis: 
+### Pipeline of Data Analysis
 1. Datasets `dailySteps_merged`, `hourlySteps_merged` and `minuteStepsWide_merged` are loaded in and filtered down to meet our assumptions for answering our driving question.
 2. An **interactive boxplot** is produced to identify outliers for each user, which are then removed.
 3. The filtered dataset is compared to the original dataset in our **adherence analysis** to determine which users' data quality is too poor to be considered in further analysis.

@@ -54,5 +54,5 @@ This question is important because understanding activity levels during commutin
 
 ### Final commentary on results
 Two graphs -- a **histogram and pie chart** -- were produced to assess whether users achieved 15 minutes of moderate activity (100 steps/min) during commute hours for at least 70% of their days recorded. The analysis revealed that **10.7%** of users meet the 70% threshold, while **89.3%** did not. This indicates that a vast majority of users do not engage in regular moderate activity during typical commute hours. <br>
-This result was intimated at by the **heatmap calendar plot** which showed that **no days had all users achieving the activity goal**, with the userbase's highest average top steps/min for 15 minutes at **74 steps/min**. <br>
+This result was intimated by the **heatmap calendar plot** which showed that **no days had all users achieving the activity goal**, with the userbase's highest average top steps/min for 15 minutes at **74 steps/min**. <br>
 This trend indicates that interventions may be required to improve this figure.

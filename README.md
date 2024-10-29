@@ -43,13 +43,14 @@ This question is important because understanding activity levels during commutin
 
 ### Adherence analysis
 1. How was it done?
-- The original number of unique dates in the minute_steps dataset was compared to the number of unique dates after filtering.
+   - The original number of unique dates in the minute_steps dataset was compared to the number of unique dates after filtering.
 2. What was found from the analysis
-- Percentages of overlap of these dates was calculated per user.
+   - Percentages of overlap of these dates was calculated per user.
 3. How that affects the results
-- Users with less than 50% overlap of dates and/or less than 10 days left were removed from the filter dataframe.
-- This removal improves the quality of the data used in our analysis, as users with patchy data are removed.
+   - Users with less than 50% overlap of dates and/or less than 10 days left were removed from the filter dataframe.
+   - This removal improves the quality of the data used in our analysis, as users with patchy data are removed.
 
 ### Final commentary on results
-To assess whether users met the activity goal consistently, two graphs -- a histogram and pie chart -- were produced to test whether users achieved 15 minutes of moderate activity (100 steps/min) during commute hours for at least 70% of their days recorded. The analysis revealed that only 10.7% of users meet the 70% threshold, while 89.3% did not. This indicates that a vast majority of users do not engage in regular moderate activity during typical commute hours. This result was intimated at by the heatmap calendar plot which showed that no days had all users achieving the activity goal, with the userbase's highest average top steps/min for 15 minutes at 74 steps/min.
+Two graphs -- a histogram and pie chart -- were produced to assess whether users achieved 15 minutes of moderate activity (100 steps/min) during commute hours for at least 70% of their days recorded. The analysis revealed that **10.7%** of users meet the 70% threshold, while 89.3% did not. This indicates that a vast majority of users do not engage in regular moderate activity during typical commute hours. <br>
+This result was intimated at by the heatmap calendar plot which showed that no days had all users achieving the activity goal, with the userbase's highest average top steps/min for 15 minutes at 74 steps/min. <br>
 This trend indicates that interventions may be required to improve this figure.

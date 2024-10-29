@@ -29,9 +29,27 @@ This question is important because understanding activity levels during commutin
 ## Product Notebook Code
 [Click to the Product Notebook](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/blob/main/Product_Notebook%20.ipynb)
 
-[Click to the Product Notebook HTML Version](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/blob/main/Product_Notebook_HTML.html)
-
 ## Product Notebook Results and Answer to the Driving Question
 [Click to the Product Notebook](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/blob/main/Product_Notebook%20.ipynb)
 
-[Click to the Product Notebook HTML Version](https://github.sydney.edu.au/eleu5921/2024-DATA3406-CC04-Group4/blob/main/Product_Notebook_HTML.html)
+### Pipeline of Data Analysis: 
+1. Datasets `dailySteps_merged`, `hourlySteps_merged` and `minuteStepsWide_merged` are loaded in and filtered down to meet our assumptions for answering our driving question.
+2. An **interactive boxplot** is produced to identify outliers for each user, which are then removed.
+3. The filtered dataset is compared to the original dataset in our **adherence analysis** to determine which users' data quality is too poor to be considered in further analysis.
+4. **Average 15 minute steps/min** are calculated **per day per user**, and **per day across all users** to determine which users meet the activity goal and whether the overall userbase meets the activity goal.
+5. An **interactive heatmap calendar plot** uses the previous average 15 minute steps/min across all users to visualise whether the overall userbase meets the activity goal.
+6. An **interactive histogram** visualises per user their regularity in meeting the activity goal, with regularity exceeding 70% considered successful activity goal achievement.
+7. A **pie chart** is also used to visualise how many users meet the activity goal on a regular base (>70% of days) -- we then use this chart to **answer** our driving question.
+
+### Adherence analysis
+1. How was it done?
+- The original number of unique dates in the minute_steps dataset was compared to the number of unique dates after filtering.
+2. What was found from the analysis
+- Percentages of overlap of these dates was calculated per user.
+3. How that affects the results
+- Users with less than 50% overlap of dates and/or less than 10 days left were removed from the filter dataframe.
+- This removal improves the quality of the data used in our analysis, as users with patchy data are removed.
+
+### Final commentary on results
+To assess whether users met the activity goal consistently, two graphs -- a histogram and pie chart -- were produced to test whether users achieved 15 minutes of moderate activity (100 steps/min) during commute hours for at least 70% of their days recorded. The analysis revealed that only 10.7% of users meet the 70% threshold, while 89.3% did not. This indicates that a vast majority of users do not engage in regular moderate activity during typical commute hours. This result was intimated at by the heatmap calendar plot which showed that no days had all users achieving the activity goal, with the userbase's highest average top steps/min for 15 minutes at 74 steps/min.
+This trend indicates that interventions may be required to improve this figure.
